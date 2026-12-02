@@ -220,8 +220,18 @@
           <video controls muted playsinline preload="none" poster="media/long-horizon/posters/plaza-underpass-reception.jpg"><source src="media/long-horizon/plaza-underpass-reception.mp4" type="video/mp4" /></video>
           <div>
             <p>INDOOR–OUTDOOR · LONG-HORIZON · REAL ROBOT · 4×</p>
-            <h3 data-zh="从广场穿过桥下通道进入室内" data-en="From the plaza through the underpass to indoors">从广场穿过桥下通道进入室内</h3>
+            <h3 data-zh="白天从广场穿过桥下通道进入室内" data-en="Daytime route from the plaza through the underpass to indoors">白天从广场穿过桥下通道进入室内</h3>
             <span class="video-note" data-zh="长程任务经过室外广场、桥下阴影和室内空间，展示机器人在明显光线变化下的跨区域导航。" data-en="This long-horizon task passes through the outdoor plaza, a shaded underpass, and an indoor space, showing cross-area navigation under substantial lighting changes.">长程任务经过室外广场、桥下阴影和室内空间，展示机器人在明显光线变化下的跨区域导航。</span>
+            <span class="video-note" data-zh="指令：从广场右转进入桥下通道，穿过对面的玻璃门，在白色前台旁停下。" data-en="Instruction: From the plaza, turn right into the underpass. Go through the glass doors on the opposite side and stop beside the white reception desk.">指令：从广场右转进入桥下通道，穿过对面的玻璃门，在白色前台旁停下。</span>
+          </div>
+        </article>
+
+        <article id="underpass-indoor-night" class="video-card long-horizon-video">
+          <video controls muted playsinline preload="none" poster="media/long-horizon/posters/plaza-underpass-reception-night.jpg"><source src="media/long-horizon/plaza-underpass-reception-night.mp4" type="video/mp4" /></video>
+          <div>
+            <p>NIGHTTIME · DAGGER · REAL ROBOT · 4×</p>
+            <h3 data-zh="夜间穿过桥下通道抵达白色前台" data-en="Nighttime route through the underpass to the white reception desk">夜间穿过桥下通道抵达白色前台</h3>
+            <span class="video-note" data-zh="原模型的室外训练数据采自白天，夜间执行同一任务时未能通过玻璃门。加入 DAgger 数据训练后，机器人在本次夜间回放中穿过玻璃门，走到白色前台旁。" data-en="The original model trained on daytime outdoor data and failed to pass through the glass doors on the same task at night. After training with additional DAgger data, the robot passed through the glass doors and reached the white reception desk in the nighttime run shown here.">原模型的室外训练数据采自白天，夜间执行同一任务时未能通过玻璃门。加入 DAgger 数据训练后，机器人在本次夜间回放中穿过玻璃门，走到白色前台旁。</span>
             <span class="video-note" data-zh="指令：从广场右转进入桥下通道，穿过对面的玻璃门，在白色前台旁停下。" data-en="Instruction: From the plaza, turn right into the underpass. Go through the glass doors on the opposite side and stop beside the white reception desk.">指令：从广场右转进入桥下通道，穿过对面的玻璃门，在白色前台旁停下。</span>
           </div>
         </article>
@@ -528,8 +538,8 @@
           <li>
             <time datetime="2026-12-02">2026-12-02</time>
             <div>
-              <h3 data-zh="新增穿越桥下通道的室内外长程任务" data-en="Added a long-horizon indoor–outdoor underpass task">新增穿越桥下通道的室内外长程任务</h3>
-              <p data-zh="新增从室外广场穿过桥下通道、经玻璃门进入室内并前往白色前台的真机回放，展示明显光线变化下的导航。" data-en="Added a real-robot replay from an outdoor plaza through a shaded underpass and glass doors toward an indoor reception desk, showing navigation across substantial lighting changes.">新增从室外广场穿过桥下通道、经玻璃门进入室内并前往白色前台的真机回放，展示明显光线变化下的导航。</p>
+              <h3 data-zh="新增桥下通道长程任务的白天与夜间回放" data-en="Added daytime and nighttime runs of the long-horizon underpass task">新增桥下通道长程任务的白天与夜间回放</h3>
+              <p data-zh="真机从室外广场穿过桥下通道，经玻璃门前往白色前台。原模型夜间未能通过玻璃门，加入 DAgger 数据后的夜间回放展示了进门并到达前台的过程。" data-en="The route goes from the outdoor plaza through the underpass and glass doors to the white reception desk. The original model failed to pass through the doors at night. The nighttime replay after training with DAgger data shows the robot entering and reaching the desk.">真机从室外广场穿过桥下通道，经玻璃门前往白色前台。原模型夜间未能通过玻璃门，加入 DAgger 数据后的夜间回放展示了进门并到达前台的过程。</p>
             </div>
           </li>
           <li>

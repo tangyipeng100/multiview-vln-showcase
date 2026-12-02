@@ -14,6 +14,7 @@ With a small set of scene-level demonstrations, the system can align spatial con
 - Long-horizon tasks over 80 m: find a yellow chair via the plant under the staircase, and reach a green-lit turnstile through two wooden doors. [Watch the cases](https://tangyipeng100.github.io/multiview-vln-showcase/#long-horizon-over-80m)
 - Indoor-to-outdoor navigation: exit through the left glass door, follow the left path outside, and move toward an automatic glass door. [Watch the case](https://tangyipeng100.github.io/multiview-vln-showcase/#indoor-outdoor)
 - Long-horizon indoor–outdoor navigation: travel from the plaza through a shaded underpass and glass doors toward an indoor reception desk, across substantial lighting changes. [Watch the case](https://tangyipeng100.github.io/multiview-vln-showcase/#underpass-indoor)
+- Nighttime run on the same route. The model trained on daytime outdoor data failed to pass through the glass doors at night. After training with additional DAgger data, the robot entered and reached the white reception desk in the recorded nighttime run. [Watch the nighttime replay](https://tangyipeng100.github.io/multiview-vln-showcase/#underpass-indoor-night)
 - Few-shot indoor-to-outdoor navigation: fine-tuned on 10 collected demonstrations, with a real-robot case from indoor stairs through a turnstile and glass doors toward an outdoor manhole under strong light and changing brightness. [Watch the case](https://tangyipeng100.github.io/multiview-vln-showcase/#few-shot-indoor-outdoor)
 - Few-shot outdoor-to-indoor navigation: fine-tuned on 13 demonstrations, entering through the left glass entrance toward an indoor umbrella rack. [Watch the case](https://tangyipeng100.github.io/multiview-vln-showcase/#few-shot-outdoor-indoor)
 - Complex-terrain long-horizon tasks: leave the bathroom area, find a black-and-yellow traffic cone, walk onto a wooden board, and continue toward a second board, using progressively longer instructions.
@@ -53,7 +54,7 @@ These videos are closed-loop online evaluations after training, not training sam
 
 ## Project timeline
 
-- **2026-12-02**: Added a long-horizon real-robot case from an outdoor plaza through an underpass and glass doors into an indoor space.
+- **2026-12-02**: Added daytime and nighttime robot runs from an outdoor plaza through an underpass and glass doors to a white reception desk. The nighttime replay shows the robot entering and reaching the desk after training with DAgger data.
 - **2026-11-24**: Added a real-robot outdoor-to-indoor navigation case targeting an umbrella rack after fine-tuning on 13 demonstrations.
 - **2026-11-20**: Added a real-robot indoor-to-outdoor case after fine-tuning on 10 collected demonstrations, illustrating few-shot performance under strong light and changing brightness.
 - **2026-11-11**: Added four Real2Sim indoor cross-area navigation replays, trained on real-world scene data and evaluated in InteriaGS.
