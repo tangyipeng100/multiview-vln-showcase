@@ -227,11 +227,11 @@
         </article>
 
         <article id="underpass-indoor-night" class="video-card long-horizon-video">
-          <video controls muted playsinline preload="none" poster="media/long-horizon/posters/plaza-underpass-reception-night.jpg"><source src="media/long-horizon/plaza-underpass-reception-night.mp4" type="video/mp4" /></video>
+          <video controls muted playsinline preload="none" poster="media/long-horizon/posters/plaza-underpass-night-dagger-comparison.jpg"><source src="media/long-horizon/plaza-underpass-night-dagger-comparison.mp4" type="video/mp4" /></video>
           <div>
-            <p>NIGHTTIME · DAGGER · REAL ROBOT · 4×</p>
-            <h3 data-zh="夜间穿过桥下通道抵达白色前台" data-en="Nighttime route through the underpass to the white reception desk">夜间穿过桥下通道抵达白色前台</h3>
-            <span class="video-note" data-zh="原模型的室外训练数据采自白天，夜间执行同一任务时未能通过玻璃门。加入 DAgger 数据训练后，机器人在本次夜间回放中穿过玻璃门，走到白色前台旁。" data-en="The original model trained on daytime outdoor data and failed to pass through the glass doors on the same task at night. After training with additional DAgger data, the robot passed through the glass doors and reached the white reception desk in the nighttime run shown here.">原模型的室外训练数据采自白天，夜间执行同一任务时未能通过玻璃门。加入 DAgger 数据训练后，机器人在本次夜间回放中穿过玻璃门，走到白色前台旁。</span>
+            <p>NIGHTTIME · DAGGER COMPARISON · REAL ROBOT</p>
+            <h3 data-zh="夜间进门的 DAgger 对照" data-en="Nighttime entrance with and without DAgger">夜间进门的 DAgger 对照</h3>
+            <span class="video-note" data-zh="上方是加入 DAgger 数据训练后的回放，机器人穿过玻璃门并到达白色前台。下方是使用白天室外数据训练的原模型，夜间未能进门。两路保留原片倍速，上方 4 倍、下方 3 倍。对照之后是加入 DAgger 数据后的完整路线回放。" data-en="Top (4×): after training with additional DAgger data, the robot passes through the glass doors and reaches the white reception desk. Bottom (3×): the original model, trained on daytime outdoor data, does not enter at night. The comparison is followed by the full run with DAgger.">上方是加入 DAgger 数据训练后的回放，机器人穿过玻璃门并到达白色前台。下方是使用白天室外数据训练的原模型，夜间未能进门。两路保留原片倍速，上方 4 倍、下方 3 倍。对照之后是加入 DAgger 数据后的完整路线回放。</span>
             <span class="video-note" data-zh="指令：从广场右转进入桥下通道，穿过对面的玻璃门，在白色前台旁停下。" data-en="Instruction: From the plaza, turn right into the underpass. Go through the glass doors on the opposite side and stop beside the white reception desk.">指令：从广场右转进入桥下通道，穿过对面的玻璃门，在白色前台旁停下。</span>
           </div>
         </article>
@@ -535,6 +535,13 @@
           <p data-zh="按时间记录新增场景、能力验证与结果边界，持续补充真实机器人任务。" data-en="A dated record of new scenes, capability tests, and result boundaries as real-robot tasks continue to expand.">按时间记录新增场景、能力验证与结果边界，持续补充真实机器人任务。</p>
         </div>
         <ol class="timeline-list">
+          <li>
+            <time datetime="2026-12-03">2026-12-03</time>
+            <div>
+              <h3 data-zh="新增夜间进门的 DAgger 对照" data-en="Added a nighttime entrance comparison with and without DAgger">新增夜间进门的 DAgger 对照</h3>
+              <p data-zh="同一桥下通道任务展示了夜间进门的两种结果。加入 DAgger 数据后，机器人穿过玻璃门并到达白色前台。原模型未能进门。" data-en="Two nighttime runs of the same underpass task show different outcomes. With DAgger data, the robot passes through the glass doors and reaches the white reception desk. The original model does not enter.">同一桥下通道任务展示了夜间进门的两种结果。加入 DAgger 数据后，机器人穿过玻璃门并到达白色前台。原模型未能进门。</p>
+            </div>
+          </li>
           <li>
             <time datetime="2026-12-02">2026-12-02</time>
             <div>

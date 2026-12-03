@@ -14,7 +14,7 @@
 - 超过 80 米的长程任务：经过楼梯下的绿植寻找黄色椅子，以及穿过两道木门前往绿灯闸机。[观看案例](https://tangyipeng100.github.io/multiview-vln-showcase/#long-horizon-over-80m)
 - 室内外贯通：穿过左侧玻璃门，沿室外左侧路径前往自动玻璃门。[观看案例](https://tangyipeng100.github.io/multiview-vln-showcase/#indoor-outdoor)
 - 室内外长程任务：从广场经过桥下通道进入室内，前往白色前台，展示室外、阴影与室内之间的光线变化。[观看案例](https://tangyipeng100.github.io/multiview-vln-showcase/#underpass-indoor)
-- 同一路线的夜间复测。室外数据采自白天的原模型在夜间未能通过玻璃门，加入 DAgger 数据训练后，机器人在这次夜间测试中进门并到达白色前台。[观看夜间回放](https://tangyipeng100.github.io/multiview-vln-showcase/#underpass-indoor-night)
+- 同一路线的夜间 DAgger 对照。上方加入 DAgger 数据训练后进门并到达白色前台，下方使用白天室外数据训练的原模型未能进门。对照后接完整夜间回放。[观看夜间对照](https://tangyipeng100.github.io/multiview-vln-showcase/#underpass-indoor-night)
 - 少样本室内外导航：使用 10 条采集数据微调，展示强光与室内外亮度变化条件下，从室内楼梯经闸机、玻璃门走向室外井盖附近的真机案例。[观看案例](https://tangyipeng100.github.io/multiview-vln-showcase/#few-shot-indoor-outdoor)
 - 少样本室外到室内导航：使用 13 条数据微调，从室外穿过左侧玻璃入口，前往室内雨伞架附近。[观看案例](https://tangyipeng100.github.io/multiview-vln-showcase/#few-shot-outdoor-indoor)
 - 复杂地形长程任务：从卫生间区域出发，寻找黑黄交通锥、走上木板并继续前往第二块木板，展示逐步延长的语义指令与真实地形通行。
@@ -58,6 +58,7 @@
 
 ## 项目时间线
 
+- **2026-12-03**：新增夜间进门的上下对照，并接上加入 DAgger 数据后的完整路线回放。
 - **2026-12-02**：新增从室外广场穿越桥下通道、经玻璃门到白色前台的白天和夜间真机回放。夜间回放记录了加入 DAgger 数据后进门并到达前台的过程。
 - **2026-11-24**：新增使用 13 条数据微调的室外到室内真机导航案例，目标是室内雨伞架。
 - **2026-11-20**：新增使用 10 条采集数据微调的室内外贯通真机案例，展示强光和亮度变化条件下的少样本表现。
