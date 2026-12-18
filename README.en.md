@@ -13,6 +13,7 @@ With a small set of scene-level demonstrations, the system can align spatial con
 - Long instructions and scene constraints: pass the China Mobile culture wall, select the warm-lit frameless doorway, and proceed past the elevators toward a brown leather sofa. [Watch the case](https://tangyipeng100.github.io/multiview-vln-showcase/#culture-wall-sofa)
 - Long-horizon tasks over 80 m: find a yellow chair via the plant under the staircase, and reach a green-lit turnstile through two wooden doors. [Watch the cases](https://tangyipeng100.github.io/multiview-vln-showcase/#long-horizon-over-80m)
 - Indoor-to-outdoor navigation: exit through the left glass door, follow the left path outside, and move toward an automatic glass door. [Watch the case](https://tangyipeng100.github.io/multiview-vln-showcase/#indoor-outdoor)
+- Monocular doorway navigation: five nighttime robot runs through the main glass entrance, with three entries and two exits. [Watch the runs](https://tangyipeng100.github.io/multiview-vln-showcase/#monocular-doorway)
 - Long-horizon indoor–outdoor navigation: travel from the plaza through a shaded underpass and glass doors toward an indoor reception desk, across substantial lighting changes. [Watch the case](https://tangyipeng100.github.io/multiview-vln-showcase/#underpass-indoor)
 - Nighttime comparison on the same route. Top: with DAgger data, the robot enters and reaches the white reception desk. Bottom: the original model trained on daytime outdoor data does not enter. The full nighttime run with DAgger follows the comparison. [Watch the nighttime comparison](https://tangyipeng100.github.io/multiview-vln-showcase/#underpass-indoor-night)
 - Few-shot indoor-to-outdoor navigation: fine-tuned on 10 collected demonstrations, with a real-robot case from indoor stairs through a turnstile and glass doors toward an outdoor manhole under strong light and changing brightness. [Watch the case](https://tangyipeng100.github.io/multiview-vln-showcase/#few-shot-indoor-outdoor)
@@ -54,6 +55,7 @@ These videos are closed-loop online evaluations after training, not training sam
 
 ## Project timeline
 
+- **2026-12-18**: Added monocular robot runs entering and exiting through the main glass entrance.
 - **2026-12-03**: Added a stacked comparison of nighttime entry with and without DAgger, followed by the full run with DAgger.
 - **2026-12-02**: Added daytime and nighttime robot runs from an outdoor plaza through an underpass and glass doors to a white reception desk. The nighttime replay shows the robot entering and reaching the desk after training with DAgger data.
 - **2026-11-24**: Added a real-robot outdoor-to-indoor navigation case targeting an umbrella rack after fine-tuning on 13 demonstrations.

@@ -13,6 +13,7 @@
 - 长指令与场景约束：经过中国移动文化墙，选择透出暖黄色灯光的无框门洞，经过电梯后前往棕色皮沙发。[观看案例](https://tangyipeng100.github.io/multiview-vln-showcase/#culture-wall-sofa)
 - 超过 80 米的长程任务：经过楼梯下的绿植寻找黄色椅子，以及穿过两道木门前往绿灯闸机。[观看案例](https://tangyipeng100.github.io/multiview-vln-showcase/#long-horizon-over-80m)
 - 室内外贯通：穿过左侧玻璃门，沿室外左侧路径前往自动玻璃门。[观看案例](https://tangyipeng100.github.io/multiview-vln-showcase/#indoor-outdoor)
+- 单目进出门：5 段夜间真机回放，包含 3 段经玻璃主入口进门和 2 段出门。[观看案例](https://tangyipeng100.github.io/multiview-vln-showcase/#monocular-doorway)
 - 室内外长程任务：从广场经过桥下通道进入室内，前往白色前台，展示室外、阴影与室内之间的光线变化。[观看案例](https://tangyipeng100.github.io/multiview-vln-showcase/#underpass-indoor)
 - 同一路线的夜间 DAgger 对照。上方加入 DAgger 数据训练后进门并到达白色前台，下方使用白天室外数据训练的原模型未能进门。对照后接完整夜间回放。[观看夜间对照](https://tangyipeng100.github.io/multiview-vln-showcase/#underpass-indoor-night)
 - 少样本室内外导航：使用 10 条采集数据微调，展示强光与室内外亮度变化条件下，从室内楼梯经闸机、玻璃门走向室外井盖附近的真机案例。[观看案例](https://tangyipeng100.github.io/multiview-vln-showcase/#few-shot-indoor-outdoor)
@@ -58,6 +59,7 @@
 
 ## 项目时间线
 
+- **2026-12-18**：新增玻璃主入口的单目进出门真机回放。
 - **2026-12-03**：新增夜间进门的上下对照，并接上加入 DAgger 数据后的完整路线回放。
 - **2026-12-02**：新增从室外广场穿越桥下通道、经玻璃门到白色前台的白天和夜间真机回放。夜间回放记录了加入 DAgger 数据后进门并到达前台的过程。
 - **2026-11-24**：新增使用 13 条数据微调的室外到室内真机导航案例，目标是室内雨伞架。
