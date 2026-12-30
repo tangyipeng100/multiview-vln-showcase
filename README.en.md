@@ -8,6 +8,8 @@ With a small set of scene-level demonstrations, the system can align spatial con
 
 ## Current demos
 
+- [Fetching fruit across floors](https://tangyipeng100.github.io/multiview-vln-showcase/#fruit-delivery): the robot takes the elevator, passes through the turnstiles and crosses the plaza to reception. A person loads the fruit and the robot brings it back to the office.
+- [Outdoor route instructions and target points](https://tangyipeng100.github.io/multiview-vln-showcase/#outdoor-semantic-goal): both runs follow “Take the road on the right and stop at the target” with different targets by a hedge and alongside a building.
 - Indoor cross-area navigation: living room to kitchen.
 - Long-horizon tasks: leave the bedroom area, follow turns and paths through glass doors, and reach either the living-room sofa or the flower arrangement under the curved staircase. Includes the full instructions and accelerated real-robot footage.
 - Long instructions and scene constraints: pass the China Mobile culture wall, select the warm-lit frameless doorway, and proceed past the elevators toward a brown leather sofa. [Watch the case](https://tangyipeng100.github.io/multiview-vln-showcase/#culture-wall-sofa)
@@ -55,6 +57,7 @@ These videos are closed-loop online evaluations after training, not training sam
 
 ## Project timeline
 
+- **2026-12-30**: Added a fruit delivery across floors and two outdoor runs combining a route instruction with a target point.
 - **2026-12-18**: Added monocular robot runs entering and exiting through the main glass entrance.
 - **2026-12-03**: Added a stacked comparison of nighttime entry with and without DAgger, followed by the full run with DAgger.
 - **2026-12-02**: Added daytime and nighttime robot runs from an outdoor plaza through an underpass and glass doors to a white reception desk. The nighttime replay shows the robot entering and reaching the desk after training with DAgger data.
